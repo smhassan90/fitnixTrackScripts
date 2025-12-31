@@ -1,0 +1,26 @@
+{
+  "name": "offline-sync",
+  "version": "1.0.0",
+  "description": "Standalone script for syncing ZKTeco attendance devices with remote API",
+  "main": "sync.js",
+  "scripts": {
+    "sync": "node sync.js",
+    "start": "node sync.js",
+    "device-info": "node get-device-info.js",
+    "test": "node test-connection.js",
+    "test-api": "node test-api-auth.js"
+  },
+  "keywords": [
+    "zkteco",
+    "attendance",
+    "sync",
+    "offline"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "zkteco": "^1.10.21"
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Configuration
+config.json
+.env
+
+# Logs
+sync.log
+*.log
+
+# Sync state
+last-sync.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
